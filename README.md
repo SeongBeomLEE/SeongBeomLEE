@@ -1,7 +1,7 @@
 ### 👋 I'm SeongBeomLEE
 
 #### 1. Career
-- (2022.08 ~ present) AI Engineer at [Konan Technology ELM Team](https://www.konantech.com/)
+- (2022.08 ~ present) AI Engineer at [Konan Technology](https://www.konantech.com/) LLM Development Team
 
 #### 2. Activities
 - Open Source Contribution - [deepagents](https://github.com/langchain-ai/deepagents/commits?author=SeongBeomLEE), [Transformers](https://github.com/huggingface/transformers/commits?author=SeongBeomLEE), [Tokenizers](https://github.com/huggingface/tokenizers/commits?author=SeongBeomLEE), [Text-Generation-Inference](https://github.com/huggingface/text-generation-inference/commits?author=SeongBeomLEE)
@@ -10,12 +10,13 @@
 - (2021-01 ~ 2022-01) Tobig's 15th
 
 #### 3. Skills and Experiences
+- Development and Operation of AI Agent Services (In-house AI Agent, Agentic RAG, Legal Search Agent)
+- Development of LLMOps Platform for Model Training and Serving
+- On-premise Deployment and Performance Tuning at Customer Sites
+- GPU Infrastructure Operation and Distributed Training Support for a National GPU Cluster
+- Development of Infrastructure Operation Agent for GPU Clusters
+- Speed Up Training for Large Language Models (Multi-node Distributed Training, Training with Fewer GPUs)
 - Search and Recommendation Modeling for Information Retrieval
-- Instruction Tuning with Large Language Model
-- Speed Up Training for Large Language Model wtih Megatron-LM and torchtune
-- Development of LLMOps Tool
-- Development of Data Annotation Tool for Instruction Tuning
-- Development of Agent System
 
 #### 4. Contacts
 - 2712qwer@gmail.com
