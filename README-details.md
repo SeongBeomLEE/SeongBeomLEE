@@ -1,13 +1,18 @@
 ### 👋 I'm SeongBeomLEE
 
 #### 1. Career
-- (2022.08 ~ present) Machine Learning Engineer at [Konan Technology ELM Team](https://www.konantech.com/)
-  - [[보도자료] 코난테크놀로지, 초거대 AI 도약 행사서 대통령께 코난LLM 선보여](https://blog.naver.com/konan_tech/223211101821)
+- (2022.08 ~ present) AI Engineer at [Konan Technology](https://www.konantech.com/) LLM Development Team
+  - [통합 엔터프라이즈 AI 플랫폼 'Agent-X' 론칭 (2026.08)](https://www.konantech.com/company/news/974)
+  - [법제처 '생성형 AI 법령검색' 사업 (2026.06)](https://www.konantech.com/company/news/963)
+  - [공공 최초 범용 생성형 AI '남부발전 KEMI' 정식 오픈 (2025.08)](https://www.konantech.com/company/news/923)
+  - [국내 첫 의료 생성형 AI 플랫폼, 한림대의료원 'HAI' 오픈 (2025.07)](https://www.konantech.com/company/news/910)
+  - [2025 AI 쇼케이스: 추론 모델, 코난 RAG-X, AIStation 공개 (2025.05)](https://www.konantech.com/company/news/897)
+  - [대통령 참석 '초거대 AI 도약' 행사서 코난 LLM 시연 (2023.09)](https://www.konantech.com/company/news/825)
+  - [4천 자 보고서 생성 'Konan LLM' 정식 출시 (2023.08)](https://www.konantech.com/company/news/822)
   - [Konan LLM 공문서 초안 작성, 질의·응답(RAG) 서비스 시연 동영상](https://www.youtube.com/watch?v=jvMWwDuhh2U)
-  - [코난테크놀로지, 국내 첫 대형언어모델 공공 도입…남부발전과 41억대 계약](https://www.konantech.com/pr/press?number=3013&pn=2&stype2=&sfi=subj&sword=)
 
 #### 2. Activities
-- Open Source Contribution - [Transformers](https://github.com/huggingface/transformers/commits?author=SeongBeomLEE), [Tokenizers](https://github.com/huggingface/tokenizers/commits?author=SeongBeomLEE), [Text-Generation-Inference](https://github.com/huggingface/text-generation-inference/commits?author=SeongBeomLEE)
+- Open Source Contribution - [deepagents](https://github.com/langchain-ai/deepagents/commits?author=SeongBeomLEE), [Transformers](https://github.com/huggingface/transformers/commits?author=SeongBeomLEE), [Tokenizers](https://github.com/huggingface/tokenizers/commits?author=SeongBeomLEE), [Text-Generation-Inference](https://github.com/huggingface/text-generation-inference/commits?author=SeongBeomLEE)
 - (2024-03 ~ 2024-06) Pseudo Lab 8th
   - [CPython-Guide](https://github.com/Pseudo-Lab/CPython-Guide)
 - (2022-01 ~ 2022-06) Naver BoostCamp AI Tech RecSys 3rd
@@ -25,11 +30,13 @@
   - [15기 정규세미나 AI 관련 교육](https://github.com/SeongBeomLEE/Tobigs15th)
 
 #### 3. Skills and Experiences
+- Development and Operation of AI Agent Services (In-house AI Agent, Agentic RAG, Legal Search Agent)
+- Development of LLMOps Platform for Model Training and Serving
+- On-premise Deployment and Performance Tuning at Customer Sites
+- GPU Infrastructure Operation and Distributed Training Support for a National GPU Cluster
+- Development of Infrastructure Operation Agent for GPU Clusters
+- Speed Up Training for Large Language Models (Multi-node Distributed Training, Training with Fewer GPUs)
 - Search and Recommendation Modeling for Information Retrieval
-- Instruction Tuning with Large Language Model
-- Speed Up Training for Large Language Model wtih Megatron-LM and torchtune
-- Development of LLMOps Tool
-- Development of Data Annotation Tool for Instruction Tuning
 
 #### 4. Contacts
 - 2712qwer@gmail.com
